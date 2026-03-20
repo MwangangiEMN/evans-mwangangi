@@ -1,48 +1,50 @@
-
-# Hi, I'm Evans
+# Hi, I'm Evans Mwangangi 👋
 
 ## Cloud & Network Engineering Enthusiast
 
-I am an aspiring Cloud & Network Engineer with hands-on experience in designing scalable systems, backend applications, and cloud-oriented architectures.
+I am an aspiring Cloud Engineer based in Melbourne, Australia, with hands-on experience in AWS infrastructure, networking, and backend systems. I enjoy building cloud-based solutions, working with Linux environments, and continuously improving my technical skills.
 
 ---
 
-## 🚀 What I Do
-- Cloud computing (AWS, Azure fundamentals)
-- Network engineering (CCNA-level knowledge)
-- System design and architecture
-- Backend development and database systems
+## 🚀 Skills
+
+- **Cloud:** AWS (EC2, S3, IAM, CloudWatch), Azure (fundamentals)
+- **Networking:** TCP/IP, Subnetting, Routing & Switching, Security Groups
+- **Operating Systems:** Linux (Ubuntu), Windows
+- **Tools:** Git, GitHub, Nginx
+- **Languages:** Python, Bash (basic)
 
 ---
 
-## 💼 Projects
+## 📂 Featured Projects
 
-### Cloud-Based Bar & Restaurant System
-A scalable platform for food ordering, booking, and vendor management with architecture-focused design.
-
-### Cloud-Based Library Management System
-A structured multi-user system for managing books, users, and transactions.
+### 🔹 Cloud Infrastructure Deployment on AWS
+Demonstrates deployment of a web server using EC2, Nginx, and CloudWatch.
+👉 https://github.com/MwangangiEMN/cloud-infrastructure-deployment-aws
 
 ---
 
-## 🛠 Skills
-- AWS (EC2, S3, IAM - foundational)
-- Networking (Routing, Switching, TCP/IP)
-- Python & Django
-- MySQL / Databases
-- System Design
-- Git & GitHub
+### 🔹 Cloud-Based Bar & Restaurant System
+A scalable system design for hospitality services and online ordering.
+👉 https://github.com/MwangangiEMN/cloud-bar-restaurant-system
 
 ---
 
-## 📈 Currently Learning
-- Terraform (Infrastructure as Code)
-- CI/CD pipelines
-- Azure cloud services
+### 🔹 Cloud-Based Library Management System
+A full-stack system for managing books, users, and transactions.
+👉 https://github.com/MwangangiEMN/cloud-library-management-system
 
 ---
 
-## 🎯 Goal
-To become a Cloud Engineer working on scalable, secure, and high-performance systems.
+## 🎯 Career Goal
+
+I am currently seeking opportunities in:
+- Cloud Engineering  
+- Network Engineering  
+- IT Infrastructure  
 
 ---
+
+## 📫 Contact Me
+
+- LinkedIn: https://www.linkedin.com/in/evans-mwangangi-a46918193/
